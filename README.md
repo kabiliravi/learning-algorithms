@@ -22,7 +22,7 @@ The [`algorithms/`](algorithms/) folder follows Jeff Erickson's textbook [*Algor
 | [11. Applications of Flows and Cuts](algorithms/11-applications-of-flows/) | 7 | bipartite matching, baseball elimination, project selection |
 | [12. NP-Hardness](algorithms/12-np-hardness/) | 5 | SAT, reductions, vertex cover, 3-coloring, Hamiltonian cycle |
 
-The [algorithms index](algorithms/README.md) links every concept. The [`data-structures/`](data-structures/) folder is reserved for data-structure topics, organized the same way.
+The [algorithms index](algorithms/README.md) links every concept. The same explanations are also published as a browsable [wiki](https://github.com/kabiliravi/learning-algorithms/wiki), with one page per chapter and per concept.
 
 ## How to read it
 
@@ -84,12 +84,7 @@ algorithms/<NN-chapter>/<concept>/
   go/         main.go      + README.md
   python/     main.py      + README.md
   javascript/ main.js      + README.md
-data-structures/<category>/<topic>/
-  ...
 ebooks/        the source textbook
-docs/
-  wiki/        source of the GitHub wiki
-  templates/   wiki page template
 ```
 
 ## Contributing
@@ -98,7 +93,7 @@ To add a topic, follow the same layout: a concept README, plus one implementatio
 
 ## Wiki
 
-Explanations of each topic also live in the [wiki](https://github.com/kabiliravi/learning-algorithms/wiki). Its pages are written in [`docs/wiki`](docs/wiki) and published automatically when changes are merged to `main`, so edit them by pull request. See [Adding a topic](docs/wiki/Adding-a-Topic.md).
+The [wiki](https://github.com/kabiliravi/learning-algorithms/wiki) presents the same explanations as linked pages: a home page with every chapter, one page per chapter and per concept, and links from each concept to its source files. The wiki is its own git repository (`https://github.com/kabiliravi/learning-algorithms.wiki.git`), edited and pushed directly. When you add or change a topic here, update its wiki page as well; see [Adding a Topic](https://github.com/kabiliravi/learning-algorithms/wiki/Adding-a-Topic).
 
 ## License
 
